@@ -10,8 +10,8 @@
   <meta name="theme-color" content="#4f46e5">
 
   <!-- Ikon untuk Android / Chrome / iPhone (Safari) -->
-  <link rel="icon" type="image/png" href="https://drive.google.com/thumbnail?id=1hsI-NewbR_Lrr0GGv9OEOYtqzLpgoTxb&sz=w512">
-  <link rel="apple-touch-icon" href="https://drive.google.com/thumbnail?id=1hsI-NewbR_Lrr0GGv9OEOYtqzLpgoTxb&sz=w512">
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="apple-touch-icon" href="icon.png">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="e-Kelas-sesipetang">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -40,7 +40,13 @@
     allow="fullscreen; camera; microphone"
     title="e-Kelas-sesipetang | SMK Senai">
   </iframe>
+
+  <script>
+    if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.protocol === 'http:')) {
+      navigator.serviceWorker.register('./sw.js').catch((err) => {
+        console.warn('Service worker registration skipped:', err);
+      });
+    }
+  </script>
 </body>
 </html>
-          
-        
