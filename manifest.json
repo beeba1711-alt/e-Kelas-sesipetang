@@ -2,3 +2,21 @@
 "name": "e-Kelas-sesipetang | SMK Senai",
 "short_name": "e-Kelas-sesipetang",
 "description": "Sistem Rekod Kehadiran Murid Sesi Petang SMK Senai",
+"start_url": "./",
+"scope": "./",
+"display": "standalone",
+"background_color": "#f8fafc",
+"theme_color": "#4f46e5",
+"icons": [
+{
+"src": "icon.png",
+"sizes": "192x192",
+"type": "image/png"
+},
+{
+"src": "icon.png",
+"sizes": "512x512",
+"type": "image/png"
+}
+]
+}
